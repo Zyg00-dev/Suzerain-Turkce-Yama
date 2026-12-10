@@ -119,14 +119,18 @@ Kurulum aracı, Türkçe yamanın güvenli ve kolay şekilde kurulması için ö
 </table>
 
 
+
 ## 📥 İndirme
 
-> İlk halka açık sürüm için yayın hazırlıkları devam etmektedir.
+<div align="center">
 
-Yama yayınlandığında güncel kurulum dosyasına Releases
-bölümünden ulaşabileceksiniz.
+[![Türkçe Yamayı İndir](https://img.shields.io/badge/TÜRKÇE_YAMAYI_İNDİR-C6A66B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zyg00-dev/Suzerain-Turkce-Yama/releases/latest)
 
-[**GitHub Releases**](https://github.com/Zyg00-dev/Suzerain-Turkce-Yama/releases)
+**4.0.0 Build: 218 | Windows | 146,91 MiB**
+
+Tamamen ücretsiz.
+
+</div>
 
 ## 💻 Uyumluluk
 
