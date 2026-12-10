@@ -53,38 +53,39 @@ Bazı İngilizce ifadeler veya çeviri hataları bulunabilir.
 - İnternet bağlantısı gerektirmeyen kurulum
 - Tamamen ücretsiz kullanım
 
+
 ## 🖼️ Oyun İçi Ekran Görüntüleri
 
 Aşağıdaki görseller, Türkçe yamanın oyun içindeki görünümünü göstermektedir.
 
 <table>
   <tr>
-    <td align="center">
-      <img src="./assets/gameplay/menu-tr.png" alt="Türkçe ana menü" width="100%"><br>
+    <td align="center" width="50%">
+      <img src="./menu-tr.png" alt="Türkçe ana menü" width="100%"><br>
       <sub><b>Türkçe Ana Menü</b></sub>
     </td>
-    <td align="center">
-      <img src="./assets/gameplay/bolgesel-harita.png" alt="Bölgesel harita" width="100%"><br>
+    <td align="center" width="50%">
+      <img src="./bolgesel-harita.png" alt="Bölgesel harita" width="100%"><br>
       <sub><b>Bölgesel Harita</b></sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="./assets/gameplay/sordland-hikaye-secimi.png" alt="Sordland hikâye seçimi" width="100%"><br>
+      <img src="./sordland-hikaye-secimi.png" alt="Sordland hikâye seçimi" width="100%"><br>
       <sub><b>Sordland Hikâye Seçimi</b></sub>
     </td>
     <td align="center">
-      <img src="./assets/gameplay/rizia-hikaye-secimi.png" alt="Rizia hikâye seçimi" width="100%"><br>
+      <img src="./rizia-hikaye-secimi.png" alt="Rizia hikâye seçimi" width="100%"><br>
       <sub><b>Rizia Hikâye Seçimi</b></sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="./assets/gameplay/sordland-diyalog.png" alt="Sordland diyalog ekranı" width="100%"><br>
+      <img src="./sordland-diyalog.png" alt="Sordland diyalog ekranı" width="100%"><br>
       <sub><b>Sordland Diyalog Ekranı</b></sub>
     </td>
     <td align="center">
-      <img src="./assets/gameplay/rizia-diyalog.png" alt="Rizia diyalog ekranı" width="100%"><br>
+      <img src="./rizia-diyalog.png" alt="Rizia diyalog ekranı" width="100%"><br>
       <sub><b>Rizia Diyalog Ekranı</b></sub>
     </td>
   </tr>
@@ -96,26 +97,27 @@ Kurulum aracı, Türkçe yamanın güvenli ve kolay şekilde kurulması için ö
 
 <table>
   <tr>
-    <td align="center">
-      <img src="./assets/installer/kurulum-hosgeldiniz.png" alt="Kurulum hoş geldiniz ekranı" width="100%"><br>
+    <td align="center" width="50%">
+      <img src="./kurulum-hosgeldiniz.png" alt="Kurulum hoş geldiniz ekranı" width="100%"><br>
       <sub><b>Hoş Geldiniz</b></sub>
     </td>
-    <td align="center">
-      <img src="./assets/installer/kurulum-klasor-secimi.png" alt="Oyun klasörü seçimi" width="100%"><br>
+    <td align="center" width="50%">
+      <img src="./kurulum-klasor-secimi.png" alt="Oyun klasörü seçimi" width="100%"><br>
       <sub><b>Oyun Klasörü Doğrulama</b></sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="./assets/installer/kurulum-basarili.png" alt="Kurulum başarılı ekranı" width="100%"><br>
+      <img src="./kurulum-basarili.png" alt="Kurulum başarılı ekranı" width="100%"><br>
       <sub><b>Kurulum Başarılı</b></sub>
     </td>
     <td align="center">
-      <img src="./assets/installer/kaldirma-basarili.png" alt="Kaldırma başarılı ekranı" width="100%"><br>
+      <img src="./kaldirma-basarili.png" alt="Kaldırma başarılı ekranı" width="100%"><br>
       <sub><b>Kaldırma Başarılı</b></sub>
     </td>
   </tr>
 </table>
+
 
 ## 📥 İndirme
 
