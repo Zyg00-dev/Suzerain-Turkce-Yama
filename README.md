@@ -1,2 +1,154 @@
-# Suzerain-Turkce-Yama
-Suzerain için ücretsiz Türkçe yama. Sordland ve Rizia desteği. Geliştirici: Zyg00.
+
+<div align="center">
+
+# SUZERAIN TÜRKÇE YAMA
+
+**Sordland'ın geleceğini ve Rizia'nın kaderini artık Türkçe belirle.**
+
+![Version](https://img.shields.io/badge/Sürüm-4.0.0_Build_218-C6A66B?style=for-the-badge)
+![Language](https://img.shields.io/badge/Dil-Türkçe-C8102E?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?style=for-the-badge)
+![Price](https://img.shields.io/badge/Ücret-Ücretsiz-238636?style=for-the-badge)
+![Developer](https://img.shields.io/badge/Geliştirici-Zyg00-333333?style=for-the-badge)
+
+**Ücretsiz ve resmî olmayan topluluk çevirisi**
+
+</div>
+
+---
+
+## 📖 Proje Hakkında
+
+Suzerain Türkçe Yama, oyunun politik atmosferini, diplomatik
+müzakerelerini, ekonomik kararlarını ve hikâyesini Türkçe
+deneyimlemek isteyen oyuncular için geliştirilmiş ücretsiz
+bir topluluk projesidir.
+
+Çeviri düzenlemeleri, uyumluluk çalışmaları, oyun içi testler
+ve özel kurulum aracı geliştirme süreçleriyle hazırlanmıştır.
+
+## 🏛️ Desteklenen İçerikler
+
+| İçerik | Durum |
+| :--- | :---: |
+| Sordland – Ana Oyun | ✅ Destekleniyor |
+| Kingdom of Rizia | ✅ Destekleniyor |
+| Oyun arayüzü | ✅ Destekleniyor |
+| Diyaloglar ve hikâye metinleri | ✅ Destekleniyor |
+| Türkçe kurulum arayüzü | ✅ Mevcut |
+
+Bazı İngilizce ifadeler veya çeviri hataları bulunabilir.
+
+## ⚙️ Yama Özellikleri
+
+- Türkçe yerelleştirme desteği
+- Özel tasarlanmış kurulum arayüzü
+- Steam oyun dizinini otomatik algılama
+- Manuel oyun dizini seçebilme
+- Otomatik dosya ve sürüm doğrulaması
+- Yedekleme ve geri yükleme sistemi
+- Hatalı kurulum sonrası geri alma mekanizması
+- Kolay kaldırma işlemi
+- İnternet bağlantısı gerektirmeyen kurulum
+- Tamamen ücretsiz kullanım
+
+## 📥 İndirme
+
+> İlk halka açık sürüm için yayın hazırlıkları devam etmektedir.
+
+Yama yayınlandığında güncel kurulum dosyasına Releases
+bölümünden ulaşabileceksiniz.
+
+[**GitHub Releases**](https://github.com/Zyg00-dev/Suzerain-Turkce-Yama/releases)
+
+## 💻 Uyumluluk
+
+| Özellik | Bilgi |
+| :--- | :--- |
+| Oyun sürümü | Suzerain 4.0.0 Build: 218 |
+| Oyun platformu | Steam |
+| İşletim sistemi | Windows |
+| Test edilen işletim sistemi | Windows 11 x64 |
+| Kurulum türü | EXE |
+| Geliştirici | Zyg00 |
+
+Farklı oyun sürümlerinde uyumluluk garanti edilmez.
+Windows 10 üzerinde çalışma henüz doğrulanmamıştır.
+
+## 🔧 Kurulum
+
+1. Yayımlandığında güncel EXE dosyasını Releases bölümünden indirin.
+2. Suzerain oyununu kapatın.
+3. Kurulum aracını çalıştırın.
+4. Oyun dizininin doğru olduğunu kontrol edin.
+5. Türkçe yama kurulumunu başlatın.
+6. Kurulum tamamlandıktan sonra oyunu açın.
+
+Kurulum öncesinde kayıt dosyalarınızı yedeklemeniz önerilir.
+
+## 🔄 Yamayı Kaldırma
+
+Kurulum aracını yeniden çalıştırarak kaldırma
+seçeneğini kullanabilirsiniz.
+
+Kurulum aracı, desteklenen koşullarda özgün oyun
+dosyalarını geri yükleyecek şekilde tasarlanmıştır.
+
+## 🛡️ Güvenlik ve Dosya Doğrulaması
+
+Kurulum aracı çevrimdışı çalışır. Telemetri, kullanıcı
+takibi veya zorunlu çevrimiçi doğrulama içermez.
+
+### VirusTotal
+
+10 Aralık 2026 tarihli tarama sonucu: **1/66**
+
+DeepInstinct tarafından yapılan tekil tespitin
+yanlış pozitif olabileceği değerlendirilmektedir.
+Henüz kesin olarak doğrulanmamıştır.
+
+[**VirusTotal analiz raporu**](https://www.virustotal.com/gui/file/6c11e4668784a633b9ec2b045ec84a630c7d258df68bf5f2f9a0ff5e41db8117/detection)
+
+### SHA-256
+
+    6c11e4668784a633b9ec2b045ec84a630c7d258df68bf5f2f9a0ff5e41db8117
+
+Kurulum dosyası dijital olarak imzalanmamıştır.
+Windows, bilinmeyen yayıncı uyarısı gösterebilir.
+
+## 🐛 Hata Bildirimi
+
+Çeviri hataları, İngilizce kalan ifadeler veya kurulum
+sorunlarıyla karşılaşırsanız GitHub Issues bölümünü
+kullanabilirsiniz.
+
+[**Hata bildir veya öneride bulun**](https://github.com/Zyg00-dev/Suzerain-Turkce-Yama/issues)
+
+## ⚖️ Telif Hakkı ve Lisans
+
+© 2026 Zyg00. Hak sahibi olduğu özgün proje
+bileşenleri üzerindeki hakları saklıdır.
+
+Bu proje tamamen ücretsizdir.
+
+Yamanın özgün proje bileşenlerinin izinsiz satılması,
+başkasına aitmiş gibi yayınlanması ve lisans
+koşullarına aykırı dağıtılması yasaktır.
+
+Suzerain'e ait orijinal içerikler ve ticari markalar
+ilgili hak sahiplerine aittir.
+
+Bu proje Torpor Games'in resmî bir ürünü değildir
+ve resmî olarak onaylandığını iddia etmemektedir.
+
+---
+
+<div align="center">
+
+### Zyg00
+
+**Türk Suzerain topluluğu için geliştirildi.**
+
+© 2026 Suzerain Türkçe Yama
+
+</div>
