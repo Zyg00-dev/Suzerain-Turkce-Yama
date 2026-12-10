@@ -1,6 +1,8 @@
 
 <div align="center">
 
+<img src="./banner.png" alt="Suzerain Türkçe Yama - Zyg00" width="100%">
+
 # SUZERAIN TÜRKÇE YAMA
 
 **Sordland'ın geleceğini ve Rizia'nın kaderini artık Türkçe belirle.**
