@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="./banner.png" alt="Suzerain Türkçe Yama - Zyg00" width="100%">
@@ -53,6 +52,70 @@ Bazı İngilizce ifadeler veya çeviri hataları bulunabilir.
 - Kolay kaldırma işlemi
 - İnternet bağlantısı gerektirmeyen kurulum
 - Tamamen ücretsiz kullanım
+
+## 🖼️ Oyun İçi Ekran Görüntüleri
+
+Aşağıdaki görseller, Türkçe yamanın oyun içindeki görünümünü göstermektedir.
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="./assets/gameplay/menu-tr.png" alt="Türkçe ana menü" width="100%"><br>
+      <sub><b>Türkçe Ana Menü</b></sub>
+    </td>
+    <td align="center">
+      <img src="./assets/gameplay/bolgesel-harita.png" alt="Bölgesel harita" width="100%"><br>
+      <sub><b>Bölgesel Harita</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./assets/gameplay/sordland-hikaye-secimi.png" alt="Sordland hikâye seçimi" width="100%"><br>
+      <sub><b>Sordland Hikâye Seçimi</b></sub>
+    </td>
+    <td align="center">
+      <img src="./assets/gameplay/rizia-hikaye-secimi.png" alt="Rizia hikâye seçimi" width="100%"><br>
+      <sub><b>Rizia Hikâye Seçimi</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./assets/gameplay/sordland-diyalog.png" alt="Sordland diyalog ekranı" width="100%"><br>
+      <sub><b>Sordland Diyalog Ekranı</b></sub>
+    </td>
+    <td align="center">
+      <img src="./assets/gameplay/rizia-diyalog.png" alt="Rizia diyalog ekranı" width="100%"><br>
+      <sub><b>Rizia Diyalog Ekranı</b></sub>
+    </td>
+  </tr>
+</table>
+
+## 🛠️ Kurulum Aracı
+
+Kurulum aracı, Türkçe yamanın güvenli ve kolay şekilde kurulması için özel olarak hazırlanmıştır.
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="./assets/installer/kurulum-hosgeldiniz.png" alt="Kurulum hoş geldiniz ekranı" width="100%"><br>
+      <sub><b>Hoş Geldiniz</b></sub>
+    </td>
+    <td align="center">
+      <img src="./assets/installer/kurulum-klasor-secimi.png" alt="Oyun klasörü seçimi" width="100%"><br>
+      <sub><b>Oyun Klasörü Doğrulama</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./assets/installer/kurulum-basarili.png" alt="Kurulum başarılı ekranı" width="100%"><br>
+      <sub><b>Kurulum Başarılı</b></sub>
+    </td>
+    <td align="center">
+      <img src="./assets/installer/kaldirma-basarili.png" alt="Kaldırma başarılı ekranı" width="100%"><br>
+      <sub><b>Kaldırma Başarılı</b></sub>
+    </td>
+  </tr>
+</table>
 
 ## 📥 İndirme
 
