@@ -6,7 +6,7 @@
 
 **Sordland'ın geleceğini ve Rizia'nın kaderini artık Türkçe belirle.**
 
-![Version](https://img.shields.io/badge/Sürüm-4.0.0_Build_218-C6A66B?style=for-the-badge)
+![Version](https://img.shields.io/badge/Sürüm-4.0.0_Build_220-C6A66B?style=for-the-badge)
 ![Language](https://img.shields.io/badge/Dil-Türkçe-C8102E?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?style=for-the-badge)
 ![Price](https://img.shields.io/badge/Ücret-Ücretsiz-238636?style=for-the-badge)
