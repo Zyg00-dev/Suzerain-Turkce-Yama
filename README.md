@@ -156,7 +156,6 @@ Tamamen ücretsiz.
 | Geliştirici | Zyg00 |
 
 Farklı oyun sürümlerinde uyumluluk garanti edilmez.
-Windows 10 üzerinde çalışma henüz doğrulanmamıştır.
 
 ## 🔧 Kurulum
 
