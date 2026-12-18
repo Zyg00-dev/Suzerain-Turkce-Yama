@@ -126,7 +126,7 @@ Kurulum aracı, Türkçe yamanın güvenli ve kolay şekilde kurulması için ö
 
 [![Türkçe Yamayı İndir](https://img.shields.io/badge/TÜRKÇE_YAMAYI_İNDİR-C6A66B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zyg00-dev/Suzerain-Turkce-Yama/releases/latest)
 
-**4.0.0 Build: 218 | Windows | 146,91 MiB**
+**4.0.0 Build: 220 | Windows | 146,91 MiB**
 
 Tamamen ücretsiz.
 
@@ -136,7 +136,7 @@ Tamamen ücretsiz.
 
 | Özellik | Bilgi |
 | :--- | :--- |
-| Oyun sürümü | Suzerain 4.0.0 Build: 218 |
+| Oyun sürümü | Suzerain 4.0.0 Build: 220 |
 | Oyun platformu | Steam |
 | İşletim sistemi | Windows |
 | Test edilen işletim sistemi | Windows 11 x64 |
