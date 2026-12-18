@@ -5,7 +5,7 @@
 
 | Oyun sürümü | Destek durumu |
 | --- | --- |
-| 4.0.0 Build: 218 | ✅ Destekleniyor |
+| 4.0.0 Build: 220 | ✅ Destekleniyor |
 | Diğer sürümler | ❌ Doğrulanmadı |
 
 ## Güvenlik ve Gizlilik
