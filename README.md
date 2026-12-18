@@ -172,13 +172,9 @@ takibi veya zorunlu çevrimiçi doğrulama içermez.
 
 ### VirusTotal
 
-10 Aralık 2026 tarihli tarama sonucu: **1/66**
+18 Aralık 2026 tarihli tarama sonucu: **TEMİZ**
 
-DeepInstinct tarafından yapılan tekil tespitin
-yanlış pozitif olabileceği değerlendirilmektedir.
-Henüz kesin olarak doğrulanmamıştır.
-
-[**VirusTotal analiz raporu**](https://www.virustotal.com/gui/file/6c11e4668784a633b9ec2b045ec84a630c7d258df68bf5f2f9a0ff5e41db8117/detection)
+[**VirusTotal analiz raporu**](https://www.virustotal.com/gui/file/7faa56a95f035c45014b88110d703f0a12ecdf1496df5858204414e491901e64?nocache=1)
 
 ### SHA-256
 
