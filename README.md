@@ -64,7 +64,7 @@ Steam, GOG ve Epic Games için tek kurulum dosyası · Tamamen ücretsiz.
 Suzerain'in atmosferine uygun olarak sıfırdan tasarlanmış tek ekranlı modern kurucu:
 
 <div align="center">
-  <img src="./assets/installer/kurucu-onizleme.png" alt="Suzerain Türkçe Yama Kurulum Aracı" width="88%"><br>
+  <img src="./kurucu-onizleme.png" alt="Suzerain Türkçe Yama Kurulum Aracı" width="88%"><br>
   <sub><b>Suzerain Türkçe Yama — Modern Kurulum Aracı</b></sub>
 </div>
 
@@ -73,31 +73,31 @@ Suzerain'in atmosferine uygun olarak sıfırdan tasarlanmış tek ekranlı moder
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="./assets/gameplay/menu-tr.png" alt="Türkçe ana menü" width="100%"><br>
+      <img src="./menu-tr.png" alt="Türkçe ana menü" width="100%"><br>
       <sub><b>Türkçe Ana Menü</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="./assets/gameplay/bolgesel-harita.png" alt="Bölgesel harita" width="100%"><br>
+      <img src="./bolgesel-harita.png" alt="Bölgesel harita" width="100%"><br>
       <sub><b>Bölgesel Harita</b></sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="./assets/gameplay/sordland-hikaye-secimi.png" alt="Sordland hikâye seçimi" width="100%"><br>
+      <img src="./sordland-hikaye-secimi.png" alt="Sordland hikâye seçimi" width="100%"><br>
       <sub><b>Sordland Hikâye Seçimi</b></sub>
     </td>
     <td align="center">
-      <img src="./assets/gameplay/rizia-hikaye-secimi.png" alt="Rizia hikâye seçimi" width="100%"><br>
+      <img src="./rizia-hikaye-secimi.png" alt="Rizia hikâye seçimi" width="100%"><br>
       <sub><b>Rizia Hikâye Seçimi</b></sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="./assets/gameplay/sordland-diyalog.png" alt="Sordland diyalog ekranı" width="100%"><br>
+      <img src="./sordland-diyalog.png" alt="Sordland diyalog ekranı" width="100%"><br>
       <sub><b>Sordland Diyalog Ekranı</b></sub>
     </td>
     <td align="center">
-      <img src="./assets/gameplay/rizia-diyalog.png" alt="Rizia diyalog ekranı" width="100%"><br>
+      <img src="./rizia-diyalog.png" alt="Rizia diyalog ekranı" width="100%"><br>
       <sub><b>Rizia Diyalog Ekranı</b></sub>
     </td>
   </tr>
@@ -150,7 +150,8 @@ Get-FileHash .\Suzerain-Turkce-Yama-Kurulum.exe -Algorithm SHA256
 
 [**VirusTotal analiz raporu**](https://www.virustotal.com/gui/file/b144f80633dcc78ab5e7e5774b7694f81b32d71c38bdbf73d78247bb8e5b476d)
 
-> Kurulum dosyası dijital olarak imzalanmamıştır; Windows ilk çalıştırmada "Bilinmeyen yayıncı" uyarısı gösterebilir.
+> **VirusTotal'daki 3 uyarı (Yanlış Pozitif / False Positive) hakkında:**  
+> Yeni özel kurucu, ücretsiz bir topluluk projesi olduğu için ücretli **dijital kod imzası (Code Signing sertifikası)** içermez. Yeni derlenmiş, imzasız ve içine sıkıştırılmış yama verisi gömülü tek dosyalık `.NET` yamaları birkaç sezgisel/yapay zekâ tabanlı tarayıcıda **yanlış pozitif (false positive)** uyarısı verebilmektedir. Kurucu hiçbir ağ isteği yapmaz, telemetri toplamaz ve yalnızca seçtiğiniz Suzerain klasöründeki yama dosyalarını günceller; Windows ilk açılışta *"Bilinmeyen yayıncı"* uyarısı gösterebilir.
 
 ## 🐛 Hata Bildirimi
 
