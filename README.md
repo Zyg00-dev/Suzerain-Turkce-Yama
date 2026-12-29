@@ -8,7 +8,8 @@
 
 ![Version](https://img.shields.io/badge/Sürüm-4.0.0_Build_220-C6A66B?style=for-the-badge)
 ![Language](https://img.shields.io/badge/Dil-Türkçe-C8102E?style=for-the-badge)
-![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-Windows_x64-0078D4?style=for-the-badge)
+![Stores](https://img.shields.io/badge/Mağazalar-Steam_%7C_GOG_%7C_Epic-1F2937?style=for-the-badge)
 ![Price](https://img.shields.io/badge/Ücret-Ücretsiz-238636?style=for-the-badge)
 ![Developer](https://img.shields.io/badge/Geliştirici-Zyg00-333333?style=for-the-badge)
 
@@ -20,204 +21,150 @@
 
 ## 📖 Proje Hakkında
 
-Suzerain Türkçe Yama, oyunun politik atmosferini, diplomatik
-müzakerelerini, ekonomik kararlarını ve hikâyesini Türkçe
-deneyimlemek isteyen oyuncular için geliştirilmiş ücretsiz
-bir topluluk projesidir.
+Suzerain Türkçe Yama, oyunun politik atmosferini, diplomatik müzakerelerini, ekonomik kararlarını ve hikâyesini doğal bir Türkçeyle deneyimlemek isteyen oyuncular için geliştirilmiş ücretsiz bir topluluk projesidir.
 
-Çeviri düzenlemeleri, uyumluluk çalışmaları, oyun içi testler
-ve özel kurulum aracı geliştirme süreçleriyle hazırlanmıştır.
+Sordland senaryosunun tamamı baştan sona gözden geçirilerek anlam, terminoloji, hitap ve yazım birliği sağlanmış; **Kingdom of Rizia** Türkçe olarak dâhil edilmiş ve tüm platformlar için tek dosyalık, özel Suzerain temalı modern bir kurucu hazırlanmıştır.
 
 ## 🏛️ Desteklenen İçerikler
 
 | İçerik | Durum |
 | :--- | :---: |
-| Sordland – Ana Oyun | ✅ Destekleniyor |
-| Kingdom of Rizia | ✅ Destekleniyor |
-| Oyun arayüzü | ✅ Destekleniyor |
-| Diyaloglar ve hikâye metinleri | ✅ Destekleniyor |
-| Türkçe kurulum arayüzü | ✅ Mevcut |
+| Sordland – Ana Oyun (baştan sona gözden geçirilmiş) | ✅ Destekleniyor |
+| Kingdom of Rizia (Türkçe olarak dâhil) | ✅ Destekleniyor |
+| Oyun arayüzü, menüler, harita ve ansiklopedi | ✅ Destekleniyor |
+| Modern Suzerain temalı tek dosyalık kurucu | ✅ Mevcut |
+| Neutral Lens DLC | ➖ Kapsam dışı (değiştirilmez) |
 
-Bazı İngilizce ifadeler veya çeviri hataları bulunabilir.
+> Çeviri sürekli geliştirilmektedir; gözden kaçan küçük ifadeler veya öneriler için Issues bölümünden bildirimde bulunabilirsiniz.
 
-## ⚙️ Yama Özellikleri
+## ⚙️ Özellikler
 
-- Türkçe yerelleştirme desteği
-- Özel tasarlanmış kurulum arayüzü
-- Steam oyun dizinini otomatik algılama
-- Manuel oyun dizini seçebilme
-- Otomatik dosya ve sürüm doğrulaması
-- Yedekleme ve geri yükleme sistemi
-- Hatalı kurulum sonrası geri alma mekanizması
-- Kolay kaldırma işlemi
-- İnternet bağlantısı gerektirmeyen kurulum
-- Tamamen ücretsiz kullanım
+- **Tek kurucu, tüm orijinal mağazalar:** Steam, GOG ve Epic Games sürümlerini otomatik algılar; gerekirse manuel klasör seçimi destekler.
+- **Hafif tek dosya (~71 MB):** Haricî program veya internet bağlantısı gerektirmez; Windows 10/11'de doğrudan açılır.
+- **Üç seviyeli uyumluluk koruması:** Kurulum öncesi tüm oyun dosyalarını doğrular; uyumsuz sürümlerde dosyalarınıza dokunmadan işlemi durdurur.
+- **Güvenli yerel yedekleme ve tek tıkla geri alma:** Özgün 22 oyun dosyası kurulum sırasında yerel olarak saklanır; istediğiniz zaman tek tıkla özgün oyuna dönebilirsiniz.
+- **Tek tıkla güncelleme:** Önceki Türkçe yama sürümlerinden doğrudan güncel sürüme geçebilirsiniz.
+- **Akıllı başlatma:** Kurulum tamamlandığında *Oyunu Başlat* düğmesi oyunu kurulu olduğu mağaza üzerinden (Steam başarımları ve bulut kayıtları bozulmadan) başlatır ve kurucuyu otomatik kapatır.
+- **Gizlilik:** Çevrimdışı çalışır; ağ isteği, telemetri veya kayıt dosyalarına müdahale yoktur.
 
+## 📥 İndirme
+
+<div align="center">
+
+[![Türkçe Yamayı İndir](https://img.shields.io/badge/TÜRKÇE_YAMAYI_İNDİR-8B1E24?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zyg00-dev/Suzerain-Turkce-Yama/releases/latest)
+
+**`Suzerain-Turkce-Yama-Kurulum.exe` · Suzerain 4.0.0 (Build 220) · Windows x64 · 71,17 MB**
+
+Steam, GOG ve Epic Games için tek kurulum dosyası · Tamamen ücretsiz.
+
+</div>
+
+## 🛠️ Kurulum Aracı
+
+Suzerain'in atmosferine uygun olarak sıfırdan tasarlanmış tek ekranlı modern kurucu:
+
+<div align="center">
+  <img src="./assets/installer/kurucu-onizleme.png" alt="Suzerain Türkçe Yama Kurulum Aracı" width="88%"><br>
+  <sub><b>Suzerain Türkçe Yama — Modern Kurulum Aracı</b></sub>
+</div>
 
 ## 🖼️ Oyun İçi Ekran Görüntüleri
-
-Aşağıdaki görseller, Türkçe yamanın oyun içindeki görünümünü göstermektedir.
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="./menu-tr.png" alt="Türkçe ana menü" width="100%"><br>
+      <img src="./assets/gameplay/menu-tr.png" alt="Türkçe ana menü" width="100%"><br>
       <sub><b>Türkçe Ana Menü</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="./bolgesel-harita.png" alt="Bölgesel harita" width="100%"><br>
+      <img src="./assets/gameplay/bolgesel-harita.png" alt="Bölgesel harita" width="100%"><br>
       <sub><b>Bölgesel Harita</b></sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="./sordland-hikaye-secimi.png" alt="Sordland hikâye seçimi" width="100%"><br>
+      <img src="./assets/gameplay/sordland-hikaye-secimi.png" alt="Sordland hikâye seçimi" width="100%"><br>
       <sub><b>Sordland Hikâye Seçimi</b></sub>
     </td>
     <td align="center">
-      <img src="./rizia-hikaye-secimi.png" alt="Rizia hikâye seçimi" width="100%"><br>
+      <img src="./assets/gameplay/rizia-hikaye-secimi.png" alt="Rizia hikâye seçimi" width="100%"><br>
       <sub><b>Rizia Hikâye Seçimi</b></sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="./sordland-diyalog.png" alt="Sordland diyalog ekranı" width="100%"><br>
+      <img src="./assets/gameplay/sordland-diyalog.png" alt="Sordland diyalog ekranı" width="100%"><br>
       <sub><b>Sordland Diyalog Ekranı</b></sub>
     </td>
     <td align="center">
-      <img src="./rizia-diyalog.png" alt="Rizia diyalog ekranı" width="100%"><br>
+      <img src="./assets/gameplay/rizia-diyalog.png" alt="Rizia diyalog ekranı" width="100%"><br>
       <sub><b>Rizia Diyalog Ekranı</b></sub>
     </td>
   </tr>
 </table>
 
-## 🛠️ Kurulum Aracı
-
-Kurulum aracı, Türkçe yamanın güvenli ve kolay şekilde kurulması için özel olarak hazırlanmıştır.
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="./kurulum-hosgeldiniz.png" alt="Kurulum hoş geldiniz ekranı" width="100%"><br>
-      <sub><b>Hoş Geldiniz</b></sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="./kurulum-klasor-secimi.png" alt="Oyun klasörü seçimi" width="100%"><br>
-      <sub><b>Oyun Klasörü Doğrulama</b></sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="./kurulum-basarili.png" alt="Kurulum başarılı ekranı" width="100%"><br>
-      <sub><b>Kurulum Başarılı</b></sub>
-    </td>
-    <td align="center">
-      <img src="./kaldirma-basarili.png" alt="Kaldırma başarılı ekranı" width="100%"><br>
-      <sub><b>Kaldırma Başarılı</b></sub>
-    </td>
-  </tr>
-</table>
-
-
-
-## 📥 İndirme (Steam)
-
-<div align="center">
-
-[![Türkçe Yamayı İndir](https://img.shields.io/badge/TÜRKÇE_YAMAYI_İNDİR-C6A66B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zyg00-dev/Suzerain-Turkce-Yama/releases/latest)
-
-**4.0.0 Build: 220 | Windows | 146,91 MiB**
-
-Tamamen ücretsiz.
-
-</div>
-
-## 📥 İndirme (Evrensel EXE)
-
-<div align="center">
-
-[![Türkçe Yamayı İndir](https://img.shields.io/badge/TÜRKÇE_YAMAYI_İNDİR-C6A66B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zyg00-dev/Suzerain-Turkce-Yama/releases#release-v4.0.0-220-evrensel-v2-rc1)
-
-**4.0.0 Build: 220 | Windows | 146,91 MiB**
-
-Tamamen ücretsiz.
-
-</div>
-
 ## 💻 Uyumluluk
 
 | Özellik | Bilgi |
 | :--- | :--- |
-| Oyun sürümü | Suzerain 4.0.0 Build: 220 |
-| Oyun platformu | Steam, Epic Games vb. |
-| İşletim sistemi | Windows |
-| Test edilen işletim sistemi | Windows 11 x64 |
-| Kurulum türü | EXE |
+| Oyun sürümü | Suzerain 4.0.0 (Build 220) |
+| Desteklenen platformlar | Steam, GOG, Epic Games (orijinal sürümler) |
+| İşletim sistemi | Windows 10 / 11 (x64) |
+| Kurulum türü | Tek dosya EXE (`Suzerain-Turkce-Yama-Kurulum.exe`) |
+| Dosya boyutu | 71,17 MB (`74.631.168` bayt) |
 | Geliştirici | Zyg00 |
 
-Farklı oyun sürümlerinde uyumluluk garanti edilmez.
+> Farklı oyun sürümlerinde veya resmi olmayan sürümlerde uyumluluk garanti edilmez.
 
-## 🔧 Kurulum
+## 🔧 Kurulum ve Güncelleme
 
-1. Yayımlandığında güncel EXE dosyasını Releases bölümünden indirin.
+1. [Releases](https://github.com/Zyg00-dev/Suzerain-Turkce-Yama/releases/latest) sayfasından `Suzerain-Turkce-Yama-Kurulum.exe` dosyasını indirin.
 2. Suzerain oyununu kapatın.
-3. Kurulum aracını çalıştırın.
-4. Oyun dizininin doğru olduğunu kontrol edin.
-5. Türkçe yama kurulumunu başlatın.
-6. Kurulum tamamlandıktan sonra oyunu açın.
+3. Kurucuyu çalıştırın; oyun klasörünüz otomatik olarak algılanacaktır (gerekirse **Klasör Seç** ile gösterebilirsiniz).
+4. Durum kartında yeşil onayı gördükten sonra **Yamayı Kur** (veya eski sürüm kuruluysa **Güncelle**) düğmesine basın.
+5. İşlem bitince **Oyunu Başlat** düğmesiyle doğrudan oyuna girebilirsiniz.
 
-Kurulum öncesinde kayıt dosyalarınızı yedeklemeniz önerilir.
+*(Önceki bir yamanın yerel yedeği silinmişse mağazanız üzerinden "Oyun dosyalarını doğrula" yaptıktan sonra kurucuyu tekrar çalıştırmanız yeterlidir.)*
 
 ## 🔄 Yamayı Kaldırma
 
-Kurulum aracını yeniden çalıştırarak kaldırma
-seçeneğini kullanabilirsiniz.
-
-Kurulum aracı, desteklenen koşullarda özgün oyun
-dosyalarını geri yükleyecek şekilde tasarlanmıştır.
+Kurucuyu yeniden çalıştırıp **Kaldır** düğmesine basarak tüm özgün oyun dosyalarını yerel yedekten tek tıkla geri yükleyebilirsiniz.
 
 ## 🛡️ Güvenlik ve Dosya Doğrulaması
 
-Kurulum aracı çevrimdışı çalışır. Telemetri, kullanıcı
-takibi veya zorunlu çevrimiçi doğrulama içermez.
-
-### VirusTotal
-
-18 Aralık 2026 tarihli tarama sonucu: **TEMİZ**
-
-[**VirusTotal analiz raporu**](https://www.virustotal.com/gui/file/7faa56a95f035c45014b88110d703f0a12ecdf1496df5858204414e491901e64?nocache=1)
+Kurulum aracı tamamen çevrimdışı çalışır; ağ bağlantısı, telemetri veya kullanıcı takibi içermez.
 
 ### SHA-256
 
-    7faa56a95f035c45014b88110d703f0a12ecdf1496df5858204414e491901e64
+```text
+b144f80633dcc78ab5e7e5774b7694f81b32d71c38bdbf73d78247bb8e5b476d
+```
 
-Kurulum dosyası dijital olarak imzalanmamıştır.
-Windows, bilinmeyen yayıncı uyarısı gösterebilir.
+PowerShell üzerinden doğrulamak için:
+
+```powershell
+Get-FileHash .\Suzerain-Turkce-Yama-Kurulum.exe -Algorithm SHA256
+```
+
+### VirusTotal
+
+[**VirusTotal analiz raporu**](https://www.virustotal.com/gui/file/b144f80633dcc78ab5e7e5774b7694f81b32d71c38bdbf73d78247bb8e5b476d)
+
+> Kurulum dosyası dijital olarak imzalanmamıştır; Windows ilk çalıştırmada "Bilinmeyen yayıncı" uyarısı gösterebilir.
 
 ## 🐛 Hata Bildirimi
 
-Çeviri hataları, İngilizce kalan ifadeler veya kurulum
-sorunlarıyla karşılaşırsanız GitHub Issues bölümünü
-kullanabilirsiniz.
+Çeviri hataları, İngilizce kalan ifadeler veya kurulum sorunlarıyla karşılaşırsanız GitHub Issues bölümünden bildirebilirsiniz.
 
 [**Hata bildir veya öneride bulun**](https://github.com/Zyg00-dev/Suzerain-Turkce-Yama/issues)
 
 ## ⚖️ Telif Hakkı ve Lisans
 
-© 2026 Zyg00. Hak sahibi olduğu özgün proje
-bileşenleri üzerindeki hakları saklıdır.
+© 2026 Zyg00. Hak sahibi olduğu özgün proje bileşenleri üzerindeki hakları saklıdır.
 
-Bu proje tamamen ücretsizdir.
-
-Yamanın özgün proje bileşenlerinin izinsiz satılması,
-başkasına aitmiş gibi yayınlanması ve lisans
-koşullarına aykırı dağıtılması yasaktır.
-
-Suzerain'e ait orijinal içerikler ve ticari markalar
-ilgili hak sahiplerine aittir.
-
-Bu proje Torpor Games'in resmî bir ürünü değildir
-ve resmî olarak onaylandığını iddia etmemektedir.
+- Bu proje tamamen ücretsizdir.
+- Yamanın özgün proje bileşenlerinin izinsiz satılması, başkasına aitmiş gibi yayınlanması ve lisans koşullarına aykırı dağıtılması yasaktır.
+- Suzerain ve Kingdom of Rizia'ya ait orijinal içerikler ve ticari markalar Torpor Games'e aittir. Bu proje Torpor Games'in resmî bir ürünü değildir.
 
 ---
 
