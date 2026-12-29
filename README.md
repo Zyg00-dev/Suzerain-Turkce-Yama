@@ -64,7 +64,7 @@ Steam, GOG ve Epic Games için tek kurulum dosyası · Tamamen ücretsiz.
 Suzerain'in atmosferine uygun olarak sıfırdan tasarlanmış tek ekranlı modern kurucu:
 
 <div align="center">
-  <img src="./kurucu-onizleme.png" alt="Suzerain Türkçe Yama Kurulum Aracı" width="88%"><br>
+  <img src="./kurucu-v3.png" alt="Suzerain Türkçe Yama Kurulum Aracı" width="88%"><br>
   <sub><b>Suzerain Türkçe Yama — Modern Kurulum Aracı</b></sub>
 </div>
 
